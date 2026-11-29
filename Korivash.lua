@@ -112,7 +112,7 @@ function addon:BuildKorivashPage(parent, style)
             row.icon:SetTexture(type(icon) == "string" and icon ~= "" and icon or neutralIcon)
             row.status:SetText(present and "Installed" or "Not installed")
             row.action:SetText(present and "Open" or "Get it on CurseForge")
-            row.action:SetEnabled(not present or type(toggle(row.entry)) == "function")
+            row.action:SetEnabled(not present or type((toggle(row.entry))) == "function")
         end
     end)
     page:SetScript("OnHide", function() link:ClearFocus() end)
