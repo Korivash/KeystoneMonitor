@@ -2,6 +2,12 @@
 
 Release notes are also posted in #km-updates on Korivash HQ: https://discord.gg/YxFRuEPSxZ
 
+## 0.12.14 - 2026-12-01
+
+### Changed
+- Updated for patch 12.1.7.
+- Version checks cannot be sent by trial accounts under the updated chat API rules.
+
 ## 0.12.13 - 2026-12-01
 
 ### Changed
