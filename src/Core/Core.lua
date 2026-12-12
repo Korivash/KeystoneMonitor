@@ -1,7 +1,7 @@
 local addonName, ns = ...
 
 ns.addonName = addonName
-ns.version = "0.12.18"
+ns.version = "0.12.20"
 ns.frame = CreateFrame("Frame", "KeystoneMonitorEventFrame")
 ns.state = {}
 ns.ui = {}
