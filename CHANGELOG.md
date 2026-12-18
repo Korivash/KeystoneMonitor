@@ -2,6 +2,11 @@
 
 Release notes are also posted in #km-updates on Korivash HQ: https://discord.gg/YxFRuEPSxZ
 
+## 0.12.22 - 2026-12-18
+
+### Fixed
+- A finished Timewalking, Heroic or Normal dungeon run no longer shows up as completed on another character, or on a fresh run of the same dungeon after leaving.
+
 ## 0.12.21 - 2026-12-17
 
 ### Changed
