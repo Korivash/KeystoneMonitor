@@ -2,6 +2,11 @@
 
 Release notes are also posted in #km-updates on Korivash HQ: https://discord.gg/YxFRuEPSxZ
 
+## 0.12.23 - 2026-12-18
+
+### Changed
+- Updated for patch 12.1.7.
+
 ## 0.12.22 - 2026-12-18
 
 ### Fixed
