@@ -130,6 +130,10 @@ function ns:SyncChallengeState(forceFull)
     end
 
     if not nowInChallenge and (wasInChallenge or forceFull) then
+        local snapshot = self.db and self.db.runtime
+        if snapshot and snapshot.completed and not (IsInInstance and IsInInstance()) then
+            self:ClearRunSnapshot()
+        end
         self:StopTicker()
         self:ResetRuntimeState()
         self._bossListKey = nil

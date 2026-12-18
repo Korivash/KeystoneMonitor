@@ -65,8 +65,11 @@ function ns:BeginDungeonRun()
 
     local snapshot = self.db.runtime
     local now = time()
+    local owner = UnitGUID and UnitGUID("player") or nil
     local resumable = snapshot
         and snapshot.key == key
+        and snapshot.owner ~= nil
+        and snapshot.owner == owner
         and type(snapshot.startedAt) == "number"
         and (now - snapshot.startedAt) < RUN_RESUME_MAX_AGE
 
@@ -82,6 +85,7 @@ function ns:BeginDungeonRun()
     else
         self.db.runtime = {
             key = key,
+            owner = owner,
             startedAt = now,
             deaths = {},
             kills = {},
