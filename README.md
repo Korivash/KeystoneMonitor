@@ -171,3 +171,7 @@ Questions, ideas, bug reports, or just want to talk with other Keystone Monitor 
 - **#keystone-monitor** - the Keystone Monitor channel: ask questions, share ideas and screenshots, get help with settings.
 - **#km-updates** - every new version is announced here with full notes.
 - Grab the **🗝️ Keystone Monitor Updates** role in **#roles** to get pinged the moment a new version is out.
+
+## License
+
+MIT License. See [LICENSE.txt](LICENSE.txt).
