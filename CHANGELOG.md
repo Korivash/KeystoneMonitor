@@ -1,6 +1,6 @@
 # Keystone Monitor Changelog
 
-Release notes are also posted in #km-updates on Korivash HQ: https://discord.gg/YxFRuEPSxZ
+Release notes are also posted in #wow-updates on Blackvane Studio: https://discord.gg/YxFRuEPSxZ
 
 ## 0.12.23 - 2026-12-18
 

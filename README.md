@@ -154,7 +154,7 @@ Type `/km resetrun` to drop the saved snapshot and start tracking the run fresh.
 **How do I report a bug?**
 Thanks for helping make Keystone Monitor better! First install BugGrabber and BugSack from CurseForge (BugGrabber catches the error, BugSack lets you see and send it), then play until the bug happens again.
 1. **Send it in game (best):** open BugSack (click its minimap icon or type `/bugsack`), go to the session with the Keystone Monitor error, click **Send bugs**, type `Korivash-Area52` (Korivash on the realm Area 52) and click **Send**. This works while Korivash is online and his character can be reached from your realm.
-2. **Or send it on Discord or GitHub:** in BugSack, click into the error and copy it with Ctrl+A, then Ctrl+C. Post it in the Keystone Monitor channel on Korivash HQ (link below), or open an [issue on GitHub](https://github.com/Korivash/KeystoneMonitor/issues).
+2. **Or send it on Discord or GitHub:** in BugSack, click into the error and copy it with Ctrl+A, then Ctrl+C. Post it in #bug-reports on Blackvane Studio (link below), or open an [issue on GitHub](https://github.com/Korivash/KeystoneMonitor/issues).
 
 A quick note about what you were doing when it happened helps a lot.
 
@@ -165,12 +165,12 @@ A quick note about what you were doing when it happened helps a lot.
 
 ## Join the community on Discord
 
-Questions, ideas, bug reports, or just want to talk with other Keystone Monitor players? Join **Korivash HQ**:
+Questions, ideas, bug reports, or just want to talk with other Keystone Monitor players? Join **Blackvane Studio**:
 **https://discord.gg/YxFRuEPSxZ**
 
-- **#keystone-monitor** - the Keystone Monitor channel: ask questions, share ideas and screenshots, get help with settings.
-- **#km-updates** - every new version is announced here with full notes.
-- Grab the **🗝️ Keystone Monitor Updates** role in **#roles** to get pinged the moment a new version is out.
+- **#wow-addons** - ask questions, share ideas, get help with settings.
+- **#wow-updates** - every new version is announced here with full notes.
+- **#bug-reports** - something broke? Tell us here.
 
 ## License
 
